@@ -1,0 +1,26 @@
+name: Test Homebrew formula
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: macos-15
+    timeout-minutes: 20
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: "1"
+      HOMEBREW_NO_INSTALL_CLEANUP: "1"
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install and test
+        run: |
+          set -euo pipefail
+          brew tap tginart/tap "$GITHUB_WORKSPACE"
+          brew install --formula tginart/tap/bladerunner
+          brew test tginart/tap/bladerunner
+          brew audit --formula tginart/tap/bladerunner
