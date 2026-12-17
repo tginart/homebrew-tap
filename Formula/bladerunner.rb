@@ -4,8 +4,8 @@
 class Bladerunner < Formula
   desc "Terminal coding agent for OpenAI Codex and Palantir AIP"
   homepage "https://github.com/tginart/bladerunner"
-  url "https://github.com/tginart/bladerunner/releases/download/v1.1.46/bladerunner-1.1.46-aarch64-apple-darwin.tar.gz"
-  sha256 "187518dd3d5e83f136495ba4bd4892f8165e5834d4cec68c5be1b83819e29d79"
+  url "https://github.com/tginart/bladerunner/releases/download/v1.2.0/bladerunner-1.2.0-aarch64-apple-darwin.tar.gz"
+  sha256 "a60e7b68854094aabae4dd5339aa3d642b05188f36d0acfd6cdb34c295aa9d59"
   license "Apache-2.0"
 
   depends_on arch: :arm64
